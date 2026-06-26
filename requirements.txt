@@ -1,0 +1,8 @@
+# OpenAI planner
+openai>=2.44.0,<3
+
+# PDF export and validation pipeline
+reportlab>=4.2,<5
+pypdf>=5,<7
+pdfplumber>=0.11,<1
+PyMuPDF>=1.24,<2
